@@ -5,3 +5,5 @@ langchain_ollama
 pypdf
 docx2txt
 contractions
+emoji
+textblob
